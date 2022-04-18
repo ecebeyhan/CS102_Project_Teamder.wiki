@@ -17,5 +17,7 @@
 * Contribution to the UI design report
 ## 4 April - 10 April
 * Discussing the implementation of the project
-
+## 11 April - 17 April
+* Discussing the implementation of the project
+* Understanding the connection between JavaFX, SceneBuilder and IntelliJ IDEA
 
