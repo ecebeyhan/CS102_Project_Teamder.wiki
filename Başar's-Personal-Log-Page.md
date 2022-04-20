@@ -36,3 +36,4 @@
 * Created most of the controller classes for our GUI.
 * Created SceneChanger class
 * Added the future of adding profile pictures.
+* Created ImageHandler class
