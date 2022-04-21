@@ -34,6 +34,7 @@
 * Added login function to the application. 
 ## 18 April - 24 April
 * Created most of the controller classes for our GUI.
-* Created SceneChanger class
+* Created SceneChanger class.
 * Added the future of adding profile pictures.
-* Created ImageHandler class
+* Created ImageHandler class.
+* Synchronized database and project to attach every user with unique image files.
