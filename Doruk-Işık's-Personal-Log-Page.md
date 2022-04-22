@@ -1,34 +1,30 @@
 # 21 February - 27 February 
-* Worked on requirements of project
+* Discussed the general features and requirements of the project
 
 # 28 February - 6 March
-* Contribution to the requirements' presentation
-* Made requirements presentation
-
+* Prepared the Requirements Presentation with my group
 
 # 7 March - 13 March
-* Worked on the requirements report of the project
-
+* Completed the Requirements Report
 
 # 14 March - 20 March
-* Brainstorming user interface ideas about the project
-
+* Discussed GUI ideas
+* Every group member got assigned to prepare a mockup of a particular part of the GUI.
 
 # 21 March- 27 March
-* Brainstorming user interface ideas about the project
-* Prepared the sketches of Teamder's UI design
-* Created a mockup for one part of Teamder's UI design by using SceneBuilder
+* Learnt how to use SceneBuilder
+* Researched how a good design should be
+* Prepared the mockup I was assigned using SceneBuilder
 
 # 28 March - 3 April
-* Contribution to the presentation for Teamder's UI design
-* Made the UI presentation
-* Contribution to the UI design report
+* Prepared the UI Design Presentation
+* Presented the UI Design Presentation in our lab session
+* Prepared the UI Design Report
 
 # 4 April - 10 April
-* Discussing the implementation of the project
+* Discussed what classes and methods we need for our project
 
 # 11 April - 17 April
-* Discussing the implementation of the project
-* Understanding the connection between JavaFX, SceneBuilder and IntelliJ IDEA
+* started to research how to implement GUI using SceneBuilder and JavaFX
 
 # 18 April - 24 April
