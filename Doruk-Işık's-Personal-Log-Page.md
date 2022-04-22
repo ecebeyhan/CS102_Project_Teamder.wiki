@@ -1,30 +1,30 @@
-# 21 February - 27 February 
+## 21 February - 27 February 
 * Discussed the general features and requirements of the project
 
-# 28 February - 6 March
+## 28 February - 6 March
 * Prepared the Requirements Presentation with my group
 
-# 7 March - 13 March
+## 7 March - 13 March
 * Completed the Requirements Report
 
-# 14 March - 20 March
+## 14 March - 20 March
 * Discussed GUI ideas
 * Every group member got assigned to prepare a mockup of a particular part of the GUI.
 
-# 21 March- 27 March
+## 21 March- 27 March
 * Learnt how to use SceneBuilder
 * Researched how a good design should be
 * Prepared the mockup I was assigned using SceneBuilder
 
-# 28 March - 3 April
+## 28 March - 3 April
 * Prepared the UI Design Presentation
 * Presented the UI Design Presentation in our lab session
 * Prepared the UI Design Report
 
-# 4 April - 10 April
+## 4 April - 10 April
 * Discussed what classes and methods we need for our project
 
-# 11 April - 17 April
+## 11 April - 17 April
 * started to research how to implement GUI using SceneBuilder and JavaFX
 
-# 18 April - 24 April
+## 18 April - 24 April
