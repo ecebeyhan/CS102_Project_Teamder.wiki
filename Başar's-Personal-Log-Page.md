@@ -38,3 +38,4 @@
 * Added the future of adding profile pictures.
 * Created ImageHandler class.
 * Synchronized database and project to attach every user with unique image files.
+* Worked on Detailed Design report.
