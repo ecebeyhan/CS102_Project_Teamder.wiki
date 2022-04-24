@@ -39,3 +39,4 @@
 * Created ImageHandler class.
 * Synchronized database and project to attach every user with unique image files.
 * Worked on Detailed Design report.
+* Added the many Database methods (such as getMatches(User), getUser(String), addMatch(User))
