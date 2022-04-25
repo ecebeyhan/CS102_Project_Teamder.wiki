@@ -20,4 +20,8 @@
 ## 11 April - 17 April
 * Discussing the implementation of the project
 * Understanding the connection between JavaFX, SceneBuilder and IntelliJ IDEA
-
+## 18 April - 24 April
+* Prepared the detailed design report
+* Learning how to change scenes for GUI
+* Added "Find a Match Page" to the repository
+## 25 April - 1 May
