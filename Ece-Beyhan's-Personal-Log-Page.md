@@ -25,3 +25,8 @@
 * Learning how to change scenes for GUI
 * Added "Find a Match Page" to the repository
 ## 25 April - 1 May
+* Discussed with teammate how to not lose the logged in user when changing scenes
+* Learnt how to show changing data derived from database for filtered matches
+* Added tableview to show filtered matches
+* Improved Find a Match Controller Class
+* Added hyperlinks that connect "find a match page" and "match page"s.
