@@ -25,6 +25,11 @@
 * Discussed what classes and methods we need for our project
 
 ## 11 April - 17 April
-* started to research how to implement GUI using SceneBuilder and JavaFX
+* Started to research how to implement GUI using SceneBuilder and JavaFX
 
 ## 18 April - 24 April
+* Prepared the Detailed Design Report
+* Continued my research on GUI
+
+## 25 April - 1 May
+* Started to implement GUI 
