@@ -32,4 +32,6 @@
 * Continued my research on GUI
 
 ## 25 April - 1 May
-* Started to implement GUI 
+* Started to research about chat function
+* Implemented GUI (match page and its controller class)
+* Worked on the features such as joining a match according to position selection
