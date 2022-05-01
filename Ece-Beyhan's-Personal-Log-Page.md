@@ -29,4 +29,5 @@
 * Learnt how to show changing data derived from database for filtered matches
 * Added tableview to show filtered matches
 * Improved Find a Match Controller Class
+* Learnt how to add hyperlinks to tableview and how to set what action is going to performed when clicked on them
 * Added hyperlinks that connect "find a match page" and "match page"s.
