@@ -41,3 +41,11 @@
 * Worked on Detailed Design report.
 * Added many Database methods (such as getMatches(User), getUser(String), addMatch(User))
 ## 25 April - 1 May
+* Mainly focused on Match object and its orientation in our sophisticated application
+* Sorting matches according to features
+* Added the methods to search matches
+* Relations between matches reached the final stage.
+* User-user relations were discussed with the team.
+* Added two methods(*) that retrieve data from the database according to the user and the activity status of the matches. 
+* Methods(*) used to show data on tables
+## 2 May - 8 May
