@@ -1,0 +1,82 @@
+
+### February 21 - February 27
+***
+
+* Chose our project and discussed its requirements
+
+
+### 28 February - 6 March
+***
+
+* Prepared the project's requirements presentation.
+
+
+### 7 March - 13 March
+***
+
+* Worked on the requirements report.
+
+
+### 14 March - 20 March
+***
+
+* Discussed some GUI ideas. 
+
+
+### 21 March- 27 March
+***
+
+* Decided on a GUI design.
+
+* Researched how to prepare a mockup design for our project.
+
+* Created the part of the mockup design that I was assigned (Profile Page).
+
+
+
+### 28 March - 3 April
+***
+
+* Contribution to the presentation for Teamder's UI design.
+
+* Presented a part of the UI design presentation in our lab session.
+
+* Contribution to the UI design report.
+
+
+### 4 April - 10 April
+***
+
+* Discussion for the implementation stage of our project.
+
+* Discussed what classes and methods we would need for Teamder.
+
+### 11 April - 17 April
+***
+
+* Discussing the implementation of the project
+
+* Researched how to implement GUI using  IntelliJ IDEA.
+
+* Researched how to use SceneBuilder to help with the implementation of GUI.
+
+* Researched how to use SceneBuilder to help with the implementation of GUI.
+
+* Researched JavaFX language.
+
+### 18 April - 24 April
+***
+
+* Prepared the Detailed Design Report.
+
+* Downloaded IntelliJ IDEA.
+
+### 25 April - 1 May
+***
+
+* 
+
+### 2 May - 8 May
+***
+
+* 
