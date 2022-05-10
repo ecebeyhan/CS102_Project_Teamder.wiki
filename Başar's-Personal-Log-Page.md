@@ -47,5 +47,15 @@
 * Relations between matches reached the final stage.
 * User-user relations were discussed with the team.
 * Added two methods(*) that retrieve data from the database according to the user and the activity status of the matches. 
-* Methods(*) used to show data on tables
+* Methods(*) used to show data on tables.
 ## 2 May - 8 May
+* More Database methods 
+* Improving the efficiency of deriving data from the database.
+* Fixed some issues related to image handling.
+* Started brainstorming about the implementation of the chat.
+* Updated many methods to increase the efficiency.
+## 9 May - 11 May
+* Default buttons now work with the "ENTER" key.
+* Back and Cancel buttons now work with the "ESC" key.
+* Messages table initialized in the database with the related columns.
+* Implementation of the chat!
