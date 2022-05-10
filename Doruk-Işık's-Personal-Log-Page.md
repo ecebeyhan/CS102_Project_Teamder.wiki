@@ -35,3 +35,6 @@
 * Started to research about chat function
 * Implemented GUI (match page and its controller class)
 * Worked on the features such as joining a match according to position selection
+
+## 2 May - 8 May
+*
