@@ -37,4 +37,11 @@
 * Worked on the features such as joining a match according to position selection
 
 ## 2 May - 8 May
-*
+* Added different sport fields (basketball,volleyball,tennis) to the match page GUI
+* Added a database method isUserInMatch to check if a user joined a match
+* Added profile page with close button fxml and controller
+
+## 9 May - 15 May
+* Implemented database method getUserInPosition 
+* User are now added to match database according to their position
+* Group meeting to prepare project presentation and demo
