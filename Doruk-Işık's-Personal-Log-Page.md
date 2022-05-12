@@ -45,3 +45,6 @@
 * Implemented database method getUserInPosition 
 * User are now added to match database according to their position
 * Group meeting to prepare project presentation and demo
+* Final changes for the application such as quit from match button, 
+  improvements on chat and position buttons
+* Finally, a group meeting to prepare the final version of the detailed design report
