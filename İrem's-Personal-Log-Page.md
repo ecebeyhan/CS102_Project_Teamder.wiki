@@ -78,18 +78,33 @@
 
 * Researching how to write GUI methods.
 
-* Understood how database works.
+* Understood how the database works.
 
 * Learned how to form a friend list inside the user's profile page.
 
-* Change some things in profile page (adding a tableview for the friend list instead of a pane).
+* Change some things on the profile page (adding a table view for the friend list instead of a pane).
 
 
 ### 2 May - 8 May
 ***
 
-* Completed the friend list on the user profile page by adding several methods.
+* Completed the friend list on the user profile page by adding several profile controller classes and database class methods.
 
 * Completed the friend list on the friend page.
 
-* Add the functions follow and unfollow.
+* Added the functions follow and unfollow.
+
+* Finished rate page.
+
+* Added the rate function.
+
+
+### 9 May - 13 May
+
+* Prepared and presented our final presentation about our desktop application.
+
+* Finished writing our detailed design report.
+
+
+
+
