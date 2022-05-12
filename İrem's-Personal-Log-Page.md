@@ -74,9 +74,22 @@
 ### 25 April - 1 May
 ***
 
-* 
+* Prepared the Friend Page.
+
+* Researching how to write GUI methods.
+
+* Understood how database works.
+
+* Learned how to form a friend list inside the user's profile page.
+
+* Change some things in profile page (adding a tableview for the friend list instead of a pane).
+
 
 ### 2 May - 8 May
 ***
 
-* 
+* Completed the friend list on the user profile page by adding several methods.
+
+* Completed the friend list on the friend page.
+
+* Add the functions follow and unfollow.
