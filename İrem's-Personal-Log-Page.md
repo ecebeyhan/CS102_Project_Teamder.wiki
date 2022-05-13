@@ -100,8 +100,9 @@
 
 
 ### 9 May - 13 May
+***
 
-* Prepared and presented our final presentation about our desktop application.
+* Prepared and presented our final presentation about our desktop application Teamder.
 
 * Finished writing our detailed design report.
 
