@@ -1,0 +1,1 @@
+Discussion of features and design of the project
