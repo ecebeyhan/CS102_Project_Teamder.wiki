@@ -52,7 +52,9 @@
       Before creating a match, users current matches's times and the new match's time that user wants to create will be checked if they coincide. If they do so, user cannot create the new match and gets an error message (Added canUserJoinMatch method in Database class to check).
 
       Handled exception that can be caused by user input. In time selection, application only accepts time in HH:mm format. If user enters in another format, he will get an error message.
-
+## 9 May - 13 May
+* Prepared our presentation for demo
+* Prepared the final version of detailed design report
       
 
       
