@@ -1,4 +1,4 @@
-# **21 February - 27 February **
+# **21 February - 27 February**
 * Discussion of general design of the project
 
 # **'8 February - 6 March**
